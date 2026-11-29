@@ -1,10 +1,8 @@
 YAML
 name: Build Android APK
-
 on:
   workflow_dispatch:
   push:
-
 jobs:
   build:
     runs-on: ubuntu-latest
