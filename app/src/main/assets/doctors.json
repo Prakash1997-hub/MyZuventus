@@ -1,0 +1,1352 @@
+[
+  {
+    "name": "A Houque",
+    "specialty": "Ent",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407154",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "A K Choudhary",
+    "specialty": "Surgeon",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-407156",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "A Kr Daimary",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-407129",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Abdul Aziz",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414158",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Abdur Mullah",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-396951",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Abhisek Deka",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-406978",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Abidur Rahman",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-407001",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Abu Sayed",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414156",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Aditya Debnath",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414371",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ahmed Ali",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-421233",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ali Ahamed",
+    "specialty": "Surgeon",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-409339",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Anil Bora",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-421236",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Anil Kumar Deka",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407002",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Animesh Koch",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-421235",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Anjan Hazarika",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-407009",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Anjan Jyoti Bhargav",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407147",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Arindam Bora",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414323",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ashik Ekbal",
+    "specialty": "Neonatologists",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414256",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ataur Rahman",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-421237",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Atiqur Rahman",
+    "specialty": "Neonatologists",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414250",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "B Das",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-407126",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "B C Kalita",
+    "specialty": "Gynecologist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414299",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "B K Chakraborty",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407006",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "B K Sharma",
+    "specialty": "Neonatologists",
+    "frequency": "1 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414254",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "B K Daimari",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-414356",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "B N Kalita",
+    "specialty": "Surgeon",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414242",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Baneswar Rabha",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414374",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Bhagirath Dey",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414289",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Bhaskar Borah",
+    "specialty": "Gynecologist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414228",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Bhaskar Kalita",
+    "specialty": "General Practitioner",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421296",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Bhaskarjyoti Saikia",
+    "specialty": "Dentist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407138",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Bijoy Bora",
+    "specialty": "Surgeon",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-409336",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Bijoy Baruah",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-414324",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Biju Basumatary",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414153",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Biren Ch Deka",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-407121",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Brojen Bhattacharjee",
+    "specialty": "Surgeon",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414245",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Budhon Ahmed",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414305",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "C P Payeng",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-407069",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Chandan Kumar Saha",
+    "specialty": "Neonatologists",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414255",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Chayen Sarkar",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-414338",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "D K Nath",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414285",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Daod Ali",
+    "specialty": "General Practitioner",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407123",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Debabrat Moran",
+    "specialty": "Gynecologist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414229",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Deborshi Mohan Deka",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414326",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Debraj Dey",
+    "specialty": "Consulting Physician",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407149",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Deepjyoti Rabha",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407145",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Dharmendra Saharia",
+    "specialty": "Consulting Physician",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407144",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Dhiraj Kalita",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414331",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Dibakor Kalita",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407010",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Dipok Chetry",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-407125",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Dulal Kalita",
+    "specialty": "Surgeon",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414246",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Durgeswar Sharma",
+    "specialty": "Gynecologist",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414260",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Fharook Ahmed",
+    "specialty": "Gynecologist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414236",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ganesh Das",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-421485",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Gaurav Das",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-406979",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Gautam Das",
+    "specialty": "Dentist",
+    "frequency": "1 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-407117",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Gautam Roy",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414350",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Gautam Kumar Borah",
+    "specialty": "Neonatologists",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414241",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Giasuddin Ahmed Ahmed",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-421474",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Gopilal Boro",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-414322",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "H K Das",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-414366",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Harajyoti Deka",
+    "specialty": "Gynecologist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414234",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Harakanta Das",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407005",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Hemanta Deka",
+    "specialty": "Ent",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407153",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Himangshu Das",
+    "specialty": "Dentist",
+    "frequency": "2 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-407136",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Hitram Kalita",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-414314",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ijajul Houque",
+    "specialty": "Neonatologists",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414239",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "J K Saharia",
+    "specialty": "Surgeon",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414248",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "J U Pradhani",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-414170",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Jahanara Khanan",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-414149",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Jainal Abedin",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414325",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Jiaur Rahman",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414321",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Jumon Sarmah",
+    "specialty": "Pediatrician",
+    "frequency": "2 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-421483",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "K L Borah",
+    "specialty": "Neonatologists",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414252",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Kaffai Tullah",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414336",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Kamal Sarma",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-407020",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Kankan Saharia",
+    "specialty": "Neonatologists",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407158",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Kaustav Saharia",
+    "specialty": "Orthopaedician",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414354",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Kaustav Mahanta",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-421473",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Khanin Das",
+    "specialty": "Neonatologists",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414257",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Khorgeswar Boro",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-414360",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Kishor Rajbongshi",
+    "specialty": "Gynecologist",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407155",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Lakhya Jyoti Sharma",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-407124",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "M Alam",
+    "specialty": "Gynecologist",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414235",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "M Mullah",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414303",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "M K Nath",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407011",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Madhop Pandit",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414342",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Malabika Roy Nath",
+    "specialty": "Dentist",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407137",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Masoom Khakhlary",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414333",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Md Faruk Hussain",
+    "specialty": "Neonatologists",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414230",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Michael Baghwar",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-406997",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Mirajul Zaman",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407017",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Mirazul Houque",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-407016",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Mohesh Deka",
+    "specialty": "Dentist",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407139",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Moksed Ali",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414349",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Mridushmita Nath",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-421484",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "N C Nath",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-407007",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "N C Sharma",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414290",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "N C Das",
+    "specialty": "Dentist",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421482",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "N G Singha",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414367",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Nabin Boro",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414223",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Naren Baroah",
+    "specialty": "Neonatologists",
+    "frequency": "2 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-414253",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Naren Baruah",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-421472",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Nizwm Daimary",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414346",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Nobonita Saika",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414304",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Nurjahan Begum",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421478",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "P Murmu",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414302",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "P C Patowary",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-407120",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "P K Khakhlary",
+    "specialty": "Surgeon",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414247",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "P N Bose",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-414369",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Pankaj Choudhary",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414301",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Paranjyoti Nath",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414145",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Partha Pratim Das",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Hatigarh,Harisinga",
+    "uid": "AS-407127",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Phonindra Chowdhury",
+    "specialty": "Surgeon",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-409349",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Poresh Choudhary",
+    "specialty": "General Practitioner",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407013",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Pramod Deka",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414310",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Pranita Saikia",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-414146",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Pranjal Saharia",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-421476",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Prasanta Goswami",
+    "specialty": "Consulting Physician",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414284",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Priyanka Dutta",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-414368",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "R Daimari",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-407015",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "R Sarkar",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414150",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "R Chou Dhury",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-421475",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "R I Ansary",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-414287",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "R K Borah",
+    "specialty": "Surgeon",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414244",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "R K Paul",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-414311",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Raffikul Islam",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-414335",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Ramesh Ch Goswami",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-407000",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Rupam Bhowal",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Kalaigaon,Puthimari",
+    "uid": "AS-407070",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Rwisumwi Daimary",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Udalguri,Pakhribari",
+    "uid": "AS-414308",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "S Mullah",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-414152",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "S H Kazi",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-414144",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "S P Agarwal",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-414288",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Safil Kafi",
+    "specialty": "Ent",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421480",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Samsul Houque",
+    "specialty": "Gynecologist",
+    "frequency": "1 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414232",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Sangita Das",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421481",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Sanswrang Brahma",
+    "specialty": "General Practitioner",
+    "frequency": "1 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414222",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Sevan Chetry",
+    "specialty": "Consulting Physician",
+    "frequency": "2 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414281",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Sujit Mandal",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Deormornoi,Khoirabari,Bhergaon,Atterikhat",
+    "uid": "AS-414330",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Sunil Sharma",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,Paneri,Kuchubil,Orangajuli",
+    "uid": "AS-414312",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Sunit Fernandez",
+    "specialty": "Gynecologist",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414237",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Swilendra Roy",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Tangla,SikaribangiaDimakuchi,Borangajuli,Atherikhat",
+    "uid": "AS-414328",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Syed Haque",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Rangamati,Sipajhar,Dipila",
+    "uid": "AS-421477",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Tapan Chetterjee",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Dhula,Kharupetia,Silbori",
+    "uid": "AS-407122",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Tapan Kumar Das",
+    "specialty": "Gynecologist",
+    "frequency": "3 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414258",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Trinayan Kalita",
+    "specialty": "Dentist",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421297",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Utpal Baruah",
+    "specialty": "Ent",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-407150",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Violina Kashyap",
+    "specialty": "Dentist",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-421479",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Yamin Ali",
+    "specialty": "General Practitioner",
+    "frequency": "2 Visit",
+    "town": "Nepalibazar,Dalgaon,Besimari",
+    "uid": "AS-407056",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  },
+  {
+    "name": "Z U Ahmed",
+    "specialty": "Orthopaedician",
+    "frequency": "2 Visit",
+    "town": "Mangaldai",
+    "uid": "AS-414353",
+    "focusBrands": "",
+    "prescribingBrands": ""
+  }
+]
